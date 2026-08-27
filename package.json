@@ -1,0 +1,20 @@
+﻿{
+  "name": "angie-ai-guide",
+  "version": "0.1.0",
+  "description": "Conversational AI Guide, Multi-Modal Voice Companion, and Workflow Navigation Framework.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "node --test dist/tests/**/*.test.js"
+  },
+  "keywords": ["ai-guide", "voice-assistant", "multi-agent", "dialogue-engine"],
+  "author": "Koray TaÅŸan",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
